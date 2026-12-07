@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compound Quest: a money game for real life</title>
+  <meta name="description" content="An interactive personal finance class that plays like a game: budgeting, emergency funds, debt, compounding, retirement accounts, 529s and insurance.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+</head>
+<body>
+  <header id="hud" hidden>
+    <button class="hud-home" data-go="map" aria-label="Back to map">⛰️ <span>Compound Quest</span></button>
+    <div class="hud-rank"><span id="hud-rank">Penny Pincher</span> · Lv <span id="hud-level">1</span></div>
+    <div class="xpbar" aria-label="Experience"><div id="hud-xpfill"></div><span id="hud-xp">0 XP</span></div>
+    <button class="hud-btn" data-go="quests">📜 Quest Log</button>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <div id="toast" role="status"></div>
+  <div id="modal" class="modal" hidden><div class="modal-card" id="modal-card"></div></div>
+
+  <footer class="disclaimer">
+    Educational game, not personal financial, tax or legal advice. Account limits shown are IRS figures for 2027;
+    the simulation uses simplified taxes and made-up market returns.
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
